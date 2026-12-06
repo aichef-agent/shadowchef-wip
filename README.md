@@ -22,7 +22,7 @@ for AI to reason about, and for future kitchen automation to follow.
 
 ## Screenshots
 (sample data only)
-<img src="shot1.jpg" width="250"> <img src="shot2.jpg" width="250"> <img src="shot3.jpg" width="250">
+<img src="chef1.jpg" width="250"> <img src="chef2.jpg" width="250"> <img src="chef3.jpg" width="250">
 
 ## Status
 In active development, private preview. Solo founder.
