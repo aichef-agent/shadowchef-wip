@@ -36,4 +36,39 @@ Development happens almost every day in a private repository on Grok Build Origi
 - Alerts when an ingredient price rise pushes a dish over its food cost target
 - Public beta
 
+## Build log
+
+Built alongside kitchen shifts with AI coding agents (Grok Build cloud agents) and Google Gemini for reading uploads. The source code is private; this is a summary of what has landed, updated as work continues.
+
+### Commits by week
+
+| Week | Commits |
+| --- | ---: |
+| 31 Aug – 6 Sep 2026 | 10 |
+| 7 Sep – 27 Sep 2026 | 0 |
+| 28 Sep – 4 Oct 2026 | 1 |
+| 5 Oct – 11 Oct 2026 | 0 |
+| 12 Oct – 18 Oct 2026 | 208 |
+| 19 Oct – 25 Oct 2026 | 48 |
+| 26 Oct – 1 Nov 2026 | 47 |
+| 2 Nov – 8 Nov 2026 | 44 |
+| 9 Nov – 15 Nov 2026 | 56 |
+| 16 Nov – 22 Nov 2026 | 45 |
+| 23 Nov – 29 Nov 2026 | 51 |
+| 30 Nov – 6 Dec 2026 | 48 |
+| **Total (to 6 Dec)** | **558** |
+
+### What landed
+
+- **31 Aug – 6 Sep:** first commit; capture-first dish screen with plate cost and 50-cover mise; invoice reading; price book with pack vs piece display.
+- **28 Sep – 4 Oct:** invoice photos are no longer kept after they are read.
+- **12 Oct – 18 Oct:** the biggest week: capture from text, photos, and PDFs; AI usage metering; organising recipes for review; plate costing; phone Capture, Inbox, and result card; approve and undo; account deletion; invoice corrections.
+- **19 Oct – 25 Oct:** menu wizard; unit conversion and decimal input; phone screen restyle; order costing.
+- **26 Oct – 1 Nov:** recipe approve on the phone; more reliable file picks; invoice prices held until the chef approves them; choose Recipe or Invoice on upload.
+- **2 Nov – 8 Nov:** invoice review on Capture; price book lock and edit; invoice date and corrections.
+- **9 Nov – 15 Nov:** invoice and receipt price reading; photo orientation; Inbox dismiss and duplicate receipts; recipe capture checks.
+- **16 Nov – 22 Nov:** better photo and receipt reading; lists for copy, print, and station boards; pack counts and honest "No price" on the order sheet; dark and light theme.
+- **23 Nov – 29 Nov:** scale a recipe batch to a cover count; Price Book import and manual price add; locked chef prices; case vs unit costing; paste-text capture; recipe library in the menu picker.
+- **30 Nov – 6 Dec:** yield matching and the recipe scaling engine; recipe paste; recipe card and house variations; selling price and food cost on dishes; linking components into a plate.
+
 X: [@Ygen_AI](https://x.com/Ygen_AI)
